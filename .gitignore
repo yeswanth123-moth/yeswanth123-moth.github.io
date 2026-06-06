@@ -1,0 +1,6 @@
+# Ignore the raw temporary image file from Gemini
+file_0000000027507208aae4a9aee26736ab.png
+
+# System files
+.DS_Store
+Thumbs.db
