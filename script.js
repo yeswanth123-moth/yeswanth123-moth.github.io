@@ -137,7 +137,7 @@ document.addEventListener('DOMContentLoaded', () => {
        TYPEWRITER EFFECT
        ========================================================================== */
     const typewriterElement = document.getElementById('typewriter');
-    const words = ["AI/ML Engineer", "Python Developer", "Generative AI Intern", "Data Analyst"];
+    const words = ["Software Engineer", "Web & Cloud Enthusiast", "Python Developer", "React Developer"];
     let wordIndex = 0;
     let charIndex = 0;
     let isDeleting = false;
